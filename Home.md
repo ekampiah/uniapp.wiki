@@ -14,6 +14,7 @@ There will also be an Admin portal which allows authorized users to:
 ## Non-functional requirements
 * The system should be able to handle 50 writes a day and up to 10 writes per second (wps)
 * Each page in the system should load in order of milliseconds
+* Form should take less than a minute to complete submission
 
 ## Tech stack
 The application will be built using
