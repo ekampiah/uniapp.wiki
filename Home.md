@@ -15,6 +15,7 @@ There will also be an Admin portal which allows authorized users to:
 * The system should be able to handle 50 writes a day and up to 10 writes per second (wps)
 * Each page in the system should load in order of milliseconds
 
+## Tech stack
 The application will be built using
 * React frontend
 * ASP.NET middleware
