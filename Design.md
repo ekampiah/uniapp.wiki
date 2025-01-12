@@ -1,5 +1,5 @@
 # API
-A REST API will be used to serve requests
+A REST API will be used to serve requests with the following endpoints.
 
 ## Enquiries
 * GET /api/enquiries
