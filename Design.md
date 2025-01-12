@@ -1,4 +1,5 @@
 # API
+A REST API will be used to serve requests
 
 ## Enquiries
 * GET /api/enquiries
