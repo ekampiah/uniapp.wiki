@@ -1,5 +1,3 @@
-# Welcome to the UniApp wiki!
-
 The first version of the app will be a simple intake form for prospective university applicant enquiries. 
 
 ## Functional requirements 
