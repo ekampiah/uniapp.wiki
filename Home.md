@@ -8,8 +8,8 @@ The main part of the application is the enquiry form.
 
 There will also be an Admin portal which allows authorized users to:
 * View form submissions
-* Change status of submission from New to Contacted. Other status types can be added later
-* Add/remove possible programs
+* Change status of submission from New to Reviewed. Other status types can be added later
+* Add/remove available programs
 
 ## Non-functional requirements
 * The system should be able to handle 50 writes a day and up to 10 writes per second (wps)
